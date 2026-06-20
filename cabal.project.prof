@@ -1,0 +1,12 @@
+import: ./cabal.project
+
+ignore-project: False
+optimization: 2
+package * 
+  program-suffix: "-profile"
+  profiling: true
+  profiling-detail: late
+  ghc-options: -threaded -finfo-table-map -fdistinct-constructor-tables -fno-prof-count-entries "-with-rtsopts= -l -pj -hi -N -s"
+
+
+

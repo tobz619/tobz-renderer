@@ -1,0 +1,7 @@
+packages: ./
+
+package *
+  ghc-options: -j8 -fspecialise-aggressively -funbox-strict-fields -fllvm "-with-rtsopts= -A128m -xn" 
+
+package linear
+  optimization: 2

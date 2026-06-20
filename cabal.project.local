@@ -1,0 +1,6 @@
+import: ./cabal.project
+
+ignore-project: False
+optimization: 2
+package game-engine 
+  ghc-options: -threaded "-with-rtsopts=-N"
